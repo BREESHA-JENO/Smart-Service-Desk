@@ -1,0 +1,151 @@
+/* Register.css - matched to Login.css style */
+
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
+  padding: 1.5rem;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Main card */
+.register-card {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 
+    0 10px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.register-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Header */
+.register-header {
+  background: #0f172a;          /* same dark slate as login */
+  color: white;
+  padding: 2.5rem 2rem 2rem;
+  text-align: center;
+}
+
+.register-header h2 {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+/* Form content */
+.register-form {
+  padding: 2.5rem 2rem 2rem;
+}
+
+/* Messages */
+.register-error {
+  color: #dc2626;
+  font-size: 0.95rem;
+  margin-bottom: 1.25rem;
+  padding: 0.75rem 1rem;
+  background: #fee2e2;
+  border-radius: 8px;
+  border-left: 4px solid #dc2626;
+}
+
+.register-success {
+  color: #16a34a;
+  font-size: 0.95rem;
+  margin-bottom: 1.25rem;
+  padding: 0.75rem 1rem;
+  background: #ecfdf5;
+  border-radius: 8px;
+  border-left: 4px solid #16a34a;
+}
+
+/* Inputs */
+.register-form input {
+  width: 100%;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.25rem;
+  font-size: 1.05rem;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background: #f9fafb;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.register-form input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+  background: white;
+}
+
+.register-form input::placeholder {
+  color: #9ca3af;
+}
+
+/* Button */
+.register-btn {
+  width: 100%;
+  padding: 1.1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background: #2563eb;           /* same blue as login */
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 0.5rem;
+}
+
+.register-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-1.5px);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+}
+
+/* Footer link */
+.register-footer {
+  text-align: center;
+  margin-top: 1.75rem;
+  font-size: 0.98rem;
+  color: #4b5563;
+  padding-bottom: 2rem;
+}
+
+.register-footer span {
+  color: #2563eb;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.register-footer span:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .register-card {
+    box-shadow: none;
+    border-radius: 0;
+  }
+  
+  .register-header {
+    padding: 2rem 1.5rem 1.75rem;
+  }
+  
+  .register-form {
+    padding: 2rem 1.5rem 2.5rem;
+  }
+}

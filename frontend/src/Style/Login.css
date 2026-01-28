@@ -1,0 +1,143 @@
+/* Login page container - full viewport centered card */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
+  padding: 1.5rem;
+  font-family: -apple-system, BlinkMacC, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Main card / form wrapper */
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 
+    0 10px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.login-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Header / title area */
+.login-header {
+  background: #0f172a;          /* dark slate for contrast */
+  color: white;
+  padding: 2.5rem 2rem 2rem;
+  text-align: center;
+}
+
+.login-header h2 {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+/* Form content */
+.login-form {
+  padding: 2.5rem 2rem 2rem;
+}
+
+/* Error message */
+.login-error {
+  color: #dc2626;
+  font-size: 0.95rem;
+  margin-bottom: 1.25rem;
+  padding: 0.75rem 1rem;
+  background: #fee2e2;
+  border-radius: 8px;
+  border-left: 4px solid #dc2626;
+}
+
+/* Input fields */
+.login-form input {
+  width: 100%;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.25rem;
+  font-size: 1.05rem;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background: #f9fafb;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.login-form input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+  background: white;
+}
+
+.login-form input::placeholder {
+  color: #9ca3af;
+}
+
+/* Submit button */
+.login-btn {
+  width: 100%;
+  padding: 1.1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 0.5rem;
+}
+
+.login-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-1.5px);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+}
+
+.login-btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* Register link area */
+.login-footer {
+  text-align: center;
+  margin-top: 1.75rem;
+  font-size: 0.98rem;
+  color: #4b5563;
+}
+
+.login-footer a {
+  color: #2563eb;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.login-footer a:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .login-card {
+    box-shadow: none;
+    border-radius: 0;
+  }
+  
+  .login-header {
+    padding: 2rem 1.5rem 1.75rem;
+  }
+  
+  .login-form {
+    padding: 2rem 1.5rem 2.5rem;
+  }
+}
